@@ -207419,7 +207419,7 @@ window.game_names = {
 	"2987290":"Nimillion - The last expedition Playtest",
 	"2987300":"\u9493\u9c7c\u9493\u9c7c",
 	"2987310":"Dominion - Rising Sun",
-	"2987320":"Animal Adventure",
+	"2987320":"Animal Adventure: Rumble",
 	"2987330":"\u30a2\u30ab\u30a4\u30ed\u30de\u30f3\u30b7\u30e7\u30f3\u5b8c\u5168\u7248",
 	"2987340":"Looping Art Museum",
 	"2987350":"Catly",
