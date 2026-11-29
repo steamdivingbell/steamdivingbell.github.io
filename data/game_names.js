@@ -202585,7 +202585,7 @@ window.game_names = {
 	"2919380":"Pax Dei Founder's Pack: Journeyman Upgrade",
 	"2919390":"Founder's Pack Upgrade: Artisan",
 	"2919400":"Founder's Pack Upgrade: Master",
-	"2919410":"\u4f4e\u6210\u672cAI\u6b66\u4fa0\u6a21\u62df\u5668",
+	"2919410":"\u795e\u96d5\u6c5f\u6e56\uff1a\u547d\u8fd0\u63a8\u6f14",
 	"2919420":"Forge Front Demo",
 	"2919430":"Forg Soundtrack",
 	"2919440":"RV Kingdom 0x0297 Beta",
