@@ -208742,7 +208742,7 @@ window.game_names = {
 	"3005650":"Lady Dracula's Mansion",
 	"3005660":"Scribe RPG",
 	"3005670":"Monterona Demo",
-	"3005690":"GameLib",
+	"3005690":"Werewolf 3D",
 	"3005700":"The last keeper",
 	"3005720":"Ink Escape: Coven Conundrum",
 	"3005730":"Eternal Damnation Demo",
