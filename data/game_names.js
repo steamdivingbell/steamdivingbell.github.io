@@ -213822,7 +213822,7 @@ window.game_names = {
 	"3077020":"DOKAPON ~Sword of Fury~",
 	"3077030":"Desktop Pets",
 	"3077050":"I Want To Be Born Again From My Girlfriend's Big Breasted Mom Demo",
-	"3077060":"Kingdom Heroes\uff1aArena",
+	"3077060":"Kingdom Heroes: Arena",
 	"3077090":"Ant Guardians",
 	"3077110":"GastoRun-Endless Mode + All skins unlocked",
 	"3077120":"A Dwarves Day",
