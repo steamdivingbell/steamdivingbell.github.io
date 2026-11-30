@@ -231188,7 +231188,7 @@ window.game_names = {
 	"3320150":"Angel Legion-DLC Summer Love D",
 	"3320170":"Rift Riff Playtest",
 	"3320180":"What's On The Menu ? Demo",
-	"3320200":"Curse of The Mask: Kaal Yoddha - An Action Adventure Game",
+	"3320200":"Kaal Yoddha: Curse of the Mask",
 	"3320210":"Maid Cafe on Electric Street Soundtrack",
 	"3320220":"Bat Blast! Soundtrack",
 	"3320250":"Timeater",
