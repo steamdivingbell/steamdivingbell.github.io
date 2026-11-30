@@ -221441,7 +221441,7 @@ window.game_names = {
 	"3186220":"CYBERSLOT",
 	"3186230":"All Whispering Tome",
 	"3186250":"Zombie Murder 3",
-	"3186260":"AstroTanto",
+	"3186260":"Astro Tanto",
 	"3186280":"Dukkido",
 	"3186300":"Nuclei",
 	"3186310":"FUR Squadron Phoenix Demo",
