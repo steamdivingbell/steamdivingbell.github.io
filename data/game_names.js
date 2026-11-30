@@ -227363,6 +227363,7 @@ window.game_names = {
 	"3266900":"The Prophecy of Horn",
 	"3266910":"Sepulchron Demo",
 	"3266920":"Potion Wilds Demo",
+	"3266940":"Visual Novel Toolbar",
 	"3266950":"Triangle - Cursed Town",
 	"3266960":"Political Party Frenzy",
 	"3266980":"I Wanna Be A Game Dev! Demo",
