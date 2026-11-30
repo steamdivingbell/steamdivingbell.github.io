@@ -232354,7 +232354,7 @@ window.game_names = {
 	"3337030":"Legend of Parry King Demo",
 	"3337040":"Planet Coaster 2: Thrill-Seekers Ride Pack",
 	"3337050":"The Night Games Collection",
-	"3337060":"kapih",
+	"3337060":"Kapih: An Unsung Hero",
 	"3337080":"Shields of Loyalty Playtest",
 	"3337100":"Typo!",
 	"3337110":"Bulletproof Tank Adventure",
