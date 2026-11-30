@@ -220342,7 +220342,7 @@ window.game_names = {
 	"3170680":"Hive Jump 2: Survivors - Art Book",
 	"3170690":"Arrowman",
 	"3170700":"Find-o'-Lantern",
-	"3170720":"Hidden Pets",
+	"3170720":"Spot the Pet!",
 	"3170730":"Slay or Fall",
 	"3170770":"Lab 77",
 	"3170780":"Space Cycle Demo",
