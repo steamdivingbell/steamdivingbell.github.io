@@ -242981,7 +242981,7 @@ window.game_names = {
 	"3484650":"Rabbiman Adventures: Welcome Pack - Customization",
 	"3484670":"Blanksword",
 	"3484680":"LES MILLS XR BODYCOMBAT",
-	"3484690":"Drones of War: FPV Drone Simulator",
+	"3484690":"Drones of War 2: FPV Drone Simulator",
 	"3484700":"WARNO - RP #6 - Kreide",
 	"3484710":"Ultranatural",
 	"3484720":"Art Of Evil Demo",
