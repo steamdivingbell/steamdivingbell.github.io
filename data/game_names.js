@@ -248903,7 +248903,7 @@ window.game_names = {
 	"3567920":"The Abyss Book",
 	"3567940":"\u5931\u4e61\u9a91\u58eb",
 	"3567950":"\u5f69\u4e91\u7269\u8bed Demo",
-	"3567980":"Serwis u Stasia",
+	"3567980":"Stan's Workshop",
 	"3568000":"Lucky Summoner",
 	"3568020":"DeepIntoDreams",
 	"3568030":"Beast and Cleaver",
