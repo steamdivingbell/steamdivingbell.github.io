@@ -252792,7 +252792,7 @@ window.game_names = {
 	"3624050":"Jolly Land Adventure",
 	"3624060":"Coil's Containment Demo",
 	"3624070":"Core Keeper Ambassador Playtest",
-	"3624090":"Patient Zero: Plague Idle",
+	"3624090":"Patient Zero: Idle Virus Simulator",
 	"3624100":"Sandwalkers Soundtrack",
 	"3624110":"Prophet Margin",
 	"3624120":"Samurai's Odyssey",
