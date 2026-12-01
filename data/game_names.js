@@ -240874,6 +240874,7 @@ window.game_names = {
 	"3455310":"\u91ce\u517d\u5c9b Demo",
 	"3455320":"Supre-Immune",
 	"3455330":"\u79d1\u6280\u7d20",
+	"3455340":"\u30a2\u30b9\u30bf\u30fc\u30b3\u30fc\u30c9\uff0fASTERCORD",
 	"3455380":"Chemical-Burn",
 	"3455390":"The Last Rose Demo",
 	"3455410":"The Red One: OCCULTATION Playtest",
