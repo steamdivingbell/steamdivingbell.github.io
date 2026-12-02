@@ -274167,7 +274167,7 @@ window.game_names = {
 	"3923860":"Street Fight Club Simulator Demo",
 	"3923870":"Beyond the Grove Demo",
 	"3923900":"GrowBud",
-	"3923910":"Replica Club \u221aD-\u30ec\u30d7\u30ea\u30ab\u30af\u30e9\u30d6 \u30eb\u30fc\u30c8D",
+	"3923910":"Replica Club \u221aD",
 	"3923920":"SHIATH Demo",
 	"3923950":"Arma Reforger - Refrogger Supporter Pack",
 	"3923970":"Arcana Automata",
