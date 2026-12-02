@@ -265754,6 +265754,7 @@ window.game_names = {
 	"3803340":"Idle Champions - Rainbow Guardian Familiar Pack",
 	"3803350":"Project B-FER: Prime Cut Demo",
 	"3803360":"After Light Fades Soundtrack",
+	"3803380":"Arena",
 	"3803390":"Buko Boko",
 	"3803410":"\u56e2\u6218\u5c0f\u602a\u517d",
 	"3803450":"Lost Vulcan Demo",
