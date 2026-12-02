@@ -266599,6 +266599,7 @@ window.game_names = {
 	"3815280":"Spirit City: Lofi Sessions - All Aboard! DLC",
 	"3815290":"The Sovereign",
 	"3815310":"Monster Mage Maze",
+	"3815320":"Hostile Systems",
 	"3815330":"Super Duper Arcade Demo",
 	"3815340":"Shuttle Mining Demo",
 	"3815350":"Combo Overload Demo",
