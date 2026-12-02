@@ -278520,7 +278520,7 @@ window.game_names = {
 	"3985450":"DJMAX RESPECT V - CLEAR PASS : S17 CLEAR POINT BOOSTER",
 	"3985460":"Football Club Manager 26 LIVE",
 	"3985470":"SUMBR Demo",
-	"3985480":"Nadia's Revenge",
+	"3985480":"Eternal Cocoon 4: Nadia's Revenge",
 	"3985490":"Finnish Inheritance",
 	"3985500":"Irian: City of ruin",
 	"3985510":"Before Exit: Supermarket Original Soundtrack",
