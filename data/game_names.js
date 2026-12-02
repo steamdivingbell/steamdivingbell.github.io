@@ -269822,7 +269822,7 @@ window.game_names = {
 	"3861870":"Future? No Thanks!",
 	"3861880":"\u4eff\u54c1\u4e00\u865f | Imitation: No.1",
 	"3861890":"Wrecking Havoc",
-	"3861900":"Pixel Legacy",
+	"3861900":"Exploria",
 	"3861910":"Kraken's Bar",
 	"3861920":"Blyte",
 	"3861930":"Pieces To Find",
