@@ -272295,6 +272295,7 @@ window.game_names = {
 	"3896520":"The Quiet After",
 	"3896540":"Idle Pixels",
 	"3896550":"Brain School Demo",
+	"3896560":"BLOODSONG: ECLIPSED!",
 	"3896570":"Frontline: War of Echoes",
 	"3896580":"Dominated by: Yandere Goth Gamer Girl 2",
 	"3896630":"\u8a5b\u5492\u93a7\u7532 - IF",
