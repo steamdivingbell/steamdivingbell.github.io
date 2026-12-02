@@ -263269,7 +263269,7 @@ window.game_names = {
 	"3768830":"Yooca: Next Horizon Demo",
 	"3768840":"Furry Adventure Club and the Holy Grail \ud83e\udd81 - Wallpapers DLC",
 	"3768870":"War Robots: Frontiers \u2014 Pro Pilot Bundle",
-	"3768880":"Torebia: Island Odyssey",
+	"3768880":"Torebia Online",
 	"3768910":"Remnants of the Rift Soundtrack",
 	"3768930":"Compress(space) Demo",
 	"3768940":"BelleCitique Demo",
