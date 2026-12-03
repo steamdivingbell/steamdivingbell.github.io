@@ -283346,6 +283346,7 @@ window.game_names = {
 	"4055030":"Red Moon Cafe",
 	"4055050":"Abracablabla",
 	"4055060":"Dream Eater",
+	"4055070":"SolutionWCMD",
 	"4055120":"Watering The Plant Girl: ROOTS & REHYDRATED",
 	"4055130":"Have You Seen This Man?",
 	"4055140":"Hello Kitty Island Adventure - City Town",
