@@ -282317,6 +282317,7 @@ window.game_names = {
 	"4040370":"A Killer Chat! Christmas - Wallpaper Bundle",
 	"4040380":"Poppidemic",
 	"4040390":"D.R.I.F.T. Demo",
+	"4040400":"Billiards Club",
 	"4040410":"Whiskers, Wizards and Wands Demo",
 	"4040420":"Poppidemic Demo",
 	"4040430":"Blood And Blade Demo",
