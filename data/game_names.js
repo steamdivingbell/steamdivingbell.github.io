@@ -292824,6 +292824,7 @@ window.game_names = {
 	"4215840":"The beach in Sanya",
 	"4215850":"Sweet Kitten",
 	"4215910":"Dream Village",
+	"4215930":"\u30c7\u30b8\u30bf\u30eb\u30b5\u30a6\u30f3\u30c9\u30c8\u30e9\u30c3\u30af\uff06\u8a2d\u5b9a\u8cc7\u6599\u96c6",
 	"4215940":"UnfAIr War: Survivors",
 	"4215970":"Fairywren",
 	"4216020":"Pit Wars",
