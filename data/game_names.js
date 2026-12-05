@@ -23991,7 +23991,7 @@ window.game_names = {
 	"451241":"MS - 5\u2605 Becky BOX",
 	"451280":"Founder's Server : Exclusive Access 2",
 	"451290":"Sunrider: Liberation Day - Theme Song",
-	"451310":"A Fold Apart",
+	"451310":"A Fold Apart: Recrafted",
 	"451320":"Founder's Server : Exclusive Access 3",
 	"451330":"IS Defense Editor",
 	"451340":"Gold Mining Simulator",
