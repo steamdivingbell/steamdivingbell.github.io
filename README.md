@@ -25,8 +25,8 @@ This project is a web app that helps you find new games on steam. The basic idea
 ## Extra features from the original
 1. I've updated the database with the latest games. You can see some statistics below -- in the end, I had to filter down the games to get something that still gave reasonable suggestions.
 2. The app is now capable of tag filtering. This helps further scope the massive list of games -- if you don't want to see horror games, you don't have to.
-3. (more to come)
-<!-- The app is now HTML-native so it is more accessible and reactive to other layouts (i.e. mobile) -->
+3. The app is now HTML-native so it is more accessible and reactive to other layouts (i.e. mobile)
+4. (more to come)
 <!-- Once I have the 'new' filter working, that should go here too -->
 
 
