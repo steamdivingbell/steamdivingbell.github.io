@@ -33975,6 +33975,7 @@ window.game_names = {
 	"583710":"Dimension Hunter Demo",
 	"583720":"Fantasy Grounds - Humanoid Monsters (Token Pack)",
 	"583730":"Ride 2 2017 Top Bikes Pack",
+	"583750":"Akata's Adventure",
 	"583760":"Slash It 2",
 	"583780":"Dark Dimensions: The Last Shift",
 	"583800":"Might & Magic Showdown - Uplay activation preview",
