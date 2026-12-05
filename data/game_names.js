@@ -40029,7 +40029,7 @@ window.game_names = {
 	"666050":"Rescue Team 7",
 	"666060":"Derelict Fleet",
 	"666080":"\u4f1d\u5275\u8a18IV ~if~",
-	"666090":"Bad Government",
+	"666090":"Bad Gov",
 	"666100":"Shooty Fruity",
 	"666110":"Break The Cookie",
 	"666120":"Dawn of the killer zombies",
