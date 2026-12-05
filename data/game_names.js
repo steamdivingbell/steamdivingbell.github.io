@@ -32360,7 +32360,7 @@ window.game_names = {
 	"564280":"Adventuring Gentleman",
 	"564290":"Trainz 2019 DLC: Mojave Sub Division",
 	"564300":"hack_me - Wallpapers",
-	"564310":"Serious Sam Fusion 2017 (beta)",
+	"564310":"Serious Sam Fusion",
 	"564320":"Serious Sam Fusion 2017: The First Encounter",
 	"564321":"Serious Sam Fusion 2017: The Second Encounter",
 	"564322":"Serious Sam Fusion 2017: Legend of the Beast",
