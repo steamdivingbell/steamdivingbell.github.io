@@ -31072,7 +31072,7 @@ window.game_names = {
 	"549071":"Pinball FX Classic VR - The Walking Dead",
 	"549080":"Graviteam Tactics: Tunisia 1943",
 	"549090":"Counter Agents",
-	"549100":"GravNewton",
+	"549100":"Gravnewton",
 	"549110":"Magi Trials - Soundtrack",
 	"549111":"Magi Trials - Wallpapers",
 	"549112":"Magi Trials - Avatars",
