@@ -25217,6 +25217,7 @@ window.game_names = {
 	"467518":"Sentinels of the Multiverse - Soundtrack (Volume 7)",
 	"467520":"Power & Revolution",
 	"467540":"Fantasy Bump",
+	"467580":"Mop Royale",
 	"467600":"Icewind Dale: Enhanced Edition Official Soundtrack",
 	"467620":"Baldur's Gate II: Enhanced Edition Official Soundtrack",
 	"467650":"Demolition",
