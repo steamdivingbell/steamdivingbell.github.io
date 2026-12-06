@@ -51901,7 +51901,7 @@ window.game_names = {
 	"842750":"Galaxy Champions TV",
 	"842760":"Highscore Processing Unit",
 	"842770":"Deadfall Tropics",
-	"842780":"NavalArt",
+	"842780":"NavalArt: Build & Battle",
 	"842810":"M\u00e4rchen Forest: Mylne and the Forest Gift [Legacy ver.]",
 	"842820":"Snail Trek 4 - Disco Donation DLC",
 	"842840":"Granado Espada: NA Server Founder's Pack - Light",
