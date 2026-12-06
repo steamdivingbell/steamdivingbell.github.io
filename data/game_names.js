@@ -47199,6 +47199,7 @@ window.game_names = {
 	"770410":"Path to Mnemosyne",
 	"770420":"Secret of Mana - Wallpaper",
 	"770460":"The Dummy Experiment",
+	"770470":"Modern Life",
 	"770490":"Death in the Water",
 	"770500":"Goblin Gearshop",
 	"770520":"Boomer Rampage",
