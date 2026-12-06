@@ -64230,6 +64230,7 @@ window.game_names = {
 	"1019133":"RPG Maker MV - Beast man Generator",
 	"1019140":"Trenchfoot Demo",
 	"1019150":"Apolune",
+	"1019160":"Card Chronicle",
 	"1019170":"Umbrella",
 	"1019180":"\u6050\u9f99\u5927\u5192\u9669",
 	"1019190":"Urizen Shadows of the Cold Deluxe Frosty Edition PLUS THE NEW WARRIORS",
