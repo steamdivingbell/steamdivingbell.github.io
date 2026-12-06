@@ -55572,6 +55572,7 @@ window.game_names = {
 	"894980":"Have You Seen My Robot?",
 	"895000":"Convergence Compulsion",
 	"895060":"My House",
+	"895090":"Fish N Chill",
 	"895110":"Magical Battle Cry",
 	"895120":"Dog Jam",
 	"895130":"\u6771\u5468\u5217\u840c\u5fd7 Philosophic Love\uff0d\u4e09\u500d\u5b58\u6a94\u6b04\u4f4d Save Slots\uff0b",
