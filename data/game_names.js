@@ -71077,6 +71077,7 @@ window.game_names = {
 	"1112510":"Mission Evilguy Demo",
 	"1112520":"Dying Light - Rais Elite Bundle",
 	"1112521":"Dying Light - Godfather Bundle",
+	"1112540":"Hentai Waifu - Artwork II",
 	"1112570":"Crime Cities",
 	"1112580":"A pirate quartermaster",
 	"1112590":"VR Paradise - Strippers Pack : Diamond, Alisson and Zoe",
