@@ -80210,6 +80210,7 @@ window.game_names = {
 	"1234410":"Valiant Gears",
 	"1234430":"Ad Infinitum",
 	"1234450":"EDGE OF DAWN",
+	"1234460":"Bernadette and the Demon Circus",
 	"1234470":"Yuhha: Stolen Treasure Demo",
 	"1234490":"Max Gentlemen Sexy Business! Soundtrack",
 	"1234500":"The Expedition",
