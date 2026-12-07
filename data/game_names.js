@@ -84799,6 +84799,7 @@ window.game_names = {
 	"1296540":"Flatworld",
 	"1296550":"Altidudes\u00ae",
 	"1296560":"Vectromirror 0\u2122",
+	"1296570":"Social Scape",
 	"1296580":"Finger Guessing King",
 	"1296590":"Elven Magic Demo",
 	"1296610":"Peglin",
