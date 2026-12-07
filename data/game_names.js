@@ -76822,6 +76822,7 @@ window.game_names = {
 	"1189380":"Beat Or Die The MiniGames",
 	"1189390":"Pixel Art Monster - Expansion Pack 14",
 	"1189400":"Locomotion Demo",
+	"1189410":"Whisperwood Idle",
 	"1189430":"Interlude",
 	"1189440":"VenusBlood FRONTIER International",
 	"1189460":"ClickCells: Office Lady",
