@@ -68389,6 +68389,7 @@ window.game_names = {
 	"1077420":"Ambidangerous",
 	"1077430":"There's a Butcher Around",
 	"1077450":"Wally and the FANTASTIC PREDATORS",
+	"1077460":"Cyber Maze Phantom Blaster",
 	"1077470":"Syntherapy",
 	"1077490":"Guns of Midnight",
 	"1077510":"Breaking Box",
