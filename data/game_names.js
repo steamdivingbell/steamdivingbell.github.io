@@ -79036,7 +79036,7 @@ window.game_names = {
 	"1217900":"Chronostation",
 	"1217910":"Tabletopia - Wingspan: European Expansion",
 	"1217930":"VR Jetpack Game",
-	"1217950":"Dr Dick Dong: Stripper Underworld",
+	"1217950":"Dr Dick Dong",
 	"1217970":"Easy Bug Manager - Cat Theme",
 	"1217980":"Vengeance Demo",
 	"1217990":"Bots & Belts",
