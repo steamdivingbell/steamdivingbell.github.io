@@ -98064,6 +98064,7 @@ window.game_names = {
 	"1478110":"S.U.M. - Slay Uncool Monsters Soundtrack",
 	"1478120":"Aerofly FS 2 - Just Flight - Hawk T1/A",
 	"1478140":"GRAVITY SHIFTER",
+	"1478150":"War Thunder - Black Friday Pack",
 	"1478160":"\u54b8\u9c7c\u55b5\u55b5",
 	"1478170":"ARKADIANAX DEMO",
 	"1478180":"The Legion of Maelstrom",
