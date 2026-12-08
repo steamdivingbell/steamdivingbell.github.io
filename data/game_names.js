@@ -97934,6 +97934,7 @@ window.game_names = {
 	"1476200":"Project: Gorgon VIP Membership",
 	"1476220":"Catch a cat for 60 seconds",
 	"1476230":"Elmarion: the Lost Temple",
+	"1476260":"Iron & Valor - Rhodesian Bush War",
 	"1476270":"Teddy Bear Wars Demo",
 	"1476290":"Welcome To Graystone",
 	"1476300":"Ambient Channels: Ambiance Machine",
