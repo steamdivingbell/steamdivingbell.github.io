@@ -92536,7 +92536,7 @@ window.game_names = {
 	"1404460":"Arcanbreak Demo",
 	"1404470":"BORIS THE ROCKET Demo",
 	"1404490":"Cursed Weekend",
-	"1404520":"Death Blonde",
+	"1404520":"Junkernauts",
 	"1404530":"RoboSkate",
 	"1404540":"Unit 404 Demo",
 	"1404550":"Legend of Xion: Royal Story \u8d5b\u6069\u4f20\u8bf4\uff1a\u7687\u5bb6\u7269\u8bed",
