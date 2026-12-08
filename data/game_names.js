@@ -95801,7 +95801,7 @@ window.game_names = {
 	"1446190":"Fantasy Grounds - Chariot of the Gods",
 	"1446200":"CYBLOC",
 	"1446220":"Recusant SDK",
-	"1446230":"Chasing Tail",
+	"1446230":"Chasing Tales",
 	"1446240":"Fantasy Grounds - Pathfinder 2 RPG - Pathfinder Society Scenario #1-17: The Perennial Crown Part 2, The Thorned Monarch",
 	"1446250":"Virtual Girl - Sex SimulatorVR",
 	"1446280":"Alice in Wonderland - a jigsaw puzzle tale",
