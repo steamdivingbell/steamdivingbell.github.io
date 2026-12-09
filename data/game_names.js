@@ -110969,6 +110969,7 @@ window.game_names = {
 	"1659690":"Power to the People Demo",
 	"1659710":"Devileader",
 	"1659720":"Devileader (Free)",
+	"1659730":"Bonsai Castles 2",
 	"1659760":"Puzzle Cafe VR",
 	"1659770":"Robolife-Days with Aino Soundtrack",
 	"1659800":"Sweet House",
