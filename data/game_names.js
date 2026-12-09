@@ -123984,6 +123984,7 @@ window.game_names = {
 	"1811340":"Spray Paint Simulator",
 	"1811350":"Zombie Hell: Infected City",
 	"1811360":"Unnatural",
+	"1811370":"Carrier Crew",
 	"1811380":"Macabre Museum",
 	"1811390":"Pacebreaker: An Experiment in AI-Perfected Exercise",
 	"1811400":"Bomb Voyage",
