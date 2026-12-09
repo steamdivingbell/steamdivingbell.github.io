@@ -106374,6 +106374,7 @@ window.game_names = {
 	"1594581":"RP x3 - Chroma Quaternion",
 	"1594582":"Experience & RP x2 - Chroma Quaternion",
 	"1594583":"Damage x2 - Chroma Quaternion",
+	"1594590":"Rune Land",
 	"1594610":"Woods of Death 2",
 	"1594630":"Soul at Stake - Back to night",
 	"1594631":"Soul at Stake - The spirit of man",
