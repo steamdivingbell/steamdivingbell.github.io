@@ -119787,6 +119787,7 @@ window.game_names = {
 	"1757240":"\u5e7d\u970a\u6848\u4ef6",
 	"1757250":"Unreal Element World",
 	"1757260":"Little Red Rocket Ship",
+	"1757270":"Offlands",
 	"1757300":"Jump Space",
 	"1757350":"ILL",
 	"1757360":"Shifting Dungeon",
