@@ -132511,6 +132511,7 @@ window.game_names = {
 	"1926710":"Jigsaw Novel - Double Trouble",
 	"1926720":"The Adventures Of Bryan Scott",
 	"1926730":"En\u2022Fem\u2022E No. 9:  Reborn",
+	"1926750":"KUBRIFT",
 	"1926780":"Find The Cats - Memory",
 	"1926800":"Ody Mos",
 	"1926810":"The Detroit After",
