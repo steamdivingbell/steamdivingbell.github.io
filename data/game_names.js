@@ -144672,6 +144672,7 @@ window.game_names = {
 	"2110300":"Spike Mtn",
 	"2110310":"Cross of Auria - The Zodiac Cache",
 	"2110320":"Ash Battle",
+	"2110340":"Advent Guard",
 	"2110360":"Amber City - Art Book",
 	"2110380":"Vlad Circus: Descend Into Madness Demo",
 	"2110390":"The Celestial Seeker",
