@@ -134353,6 +134353,7 @@ window.game_names = {
 	"1950090":"Casino Resort Tower Demo",
 	"1950100":"Pirates: Golden tits chapter 1 Demo",
 	"1950110":"NeoTerra Playtest",
+	"1950120":"Primal Rush",
 	"1950130":"\u5f15\u529b\u9b54\u65b9\u6d4b\u8bd5 - TestDemo",
 	"1950150":"Mission Ammunition Demo",
 	"1950180":"Room Box Playtest",
