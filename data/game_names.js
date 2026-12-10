@@ -127343,7 +127343,7 @@ window.game_names = {
 	"1856200":"Archipelago Demo",
 	"1856210":"The Frozen Kingdom",
 	"1856250":"Pirates of Gravitae Demo",
-	"1856270":"Brolections 2022",
+	"1856270":"Brolections 2027",
 	"1856280":"Stardander Playtest",
 	"1856290":"Stalks Stalks Stalks - Support the Devs DLC",
 	"1856300":"Project Voidcraft",
