@@ -142383,6 +142383,7 @@ window.game_names = {
 	"2079590":"Dark Sun",
 	"2079600":"MOVAFORT",
 	"2079610":"Wand Out - A 3D Magical Gay Novel",
+	"2079620":"The Chronicles of Myrtana: Archolos \u2014 Hardcore Mode",
 	"2079630":"Conrad Stevenson's Paranormal P.I. Playtest",
 	"2079640":"Lazers Hurt",
 	"2079680":"Evolution Tale",
