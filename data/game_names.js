@@ -147303,6 +147303,7 @@ window.game_names = {
 	"2145620":"Qabara The Artist Soundtrack",
 	"2145630":"TAKIBI Demo",
 	"2145640":"Mikiwam: Solarpunk Herbalism",
+	"2145660":"Runaway Ramble",
 	"2145700":"Tead",
 	"2145710":"Crystal Squad",
 	"2145720":"Petit Petit Petit",
