@@ -35787,5 +35787,22 @@ window.reviews = {
 	"4492990":{"positive":87,"total":98},
 	"4493130":{"positive":1119,"total":1146},
 	"4494970":{"positive":179,"total":186},
-	"4496240":{"positive":87,"total":95}
+	"4496240":{"positive":87,"total":95},
+	"4496440":{"positive":10,"total":10},
+	"4496690":{"positive":21,"total":21},
+	"4498140":{"positive":917,"total":965},
+	"4498360":{"positive":12,"total":12},
+	"4499040":{"positive":21,"total":23},
+	"4499840":{"positive":11,"total":11},
+	"4499900":{"positive":12,"total":12},
+	"4500240":{"positive":10,"total":10},
+	"4500370":{"positive":31,"total":32},
+	"4502700":{"positive":81,"total":95},
+	"4502710":{"positive":1170,"total":1238},
+	"4503490":{"positive":22,"total":24},
+	"4503600":{"positive":31,"total":35},
+	"4503640":{"positive":219,"total":233},
+	"4503690":{"positive":26,"total":27},
+	"4504460":{"positive":140,"total":148},
+	"4504940":{"positive":23,"total":23}
 }
