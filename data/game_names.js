@@ -167275,6 +167275,7 @@ window.game_names = {
 	"2411640":"Demegraunt",
 	"2411660":"Magic Machine Gun",
 	"2411670":"Holy Ship",
+	"2411680":"Back 4 Blood 2",
 	"2411700":"Tribe XR - Lifetime Subscription",
 	"2411710":"Espire 1: VR Operative Soundtrack",
 	"2411730":"Lord Privateer",
