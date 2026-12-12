@@ -169559,6 +169559,7 @@ window.game_names = {
 	"2442363":"Dinogen Online: Commando Bundle",
 	"2442364":"Dinogen Online: Support Bundle",
 	"2442365":"Dinogen Online: Hunter Bundle",
+	"2442370":"Realmwright",
 	"2442380":"SNK VS. CAPCOM SVC CHAOS",
 	"2442390":"Escape from the Room of the Serving Doll",
 	"2442400":"Sex doll came to Life",
