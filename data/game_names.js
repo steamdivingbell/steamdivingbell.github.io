@@ -156486,6 +156486,7 @@ window.game_names = {
 	"2268090":"Pet Dragon Girl 18+ Adult Only Content",
 	"2268140":"Mental: The Dark Night",
 	"2268160":"Maze / Break",
+	"2268180":"Croquis City",
 	"2268200":"WakaVR",
 	"2268220":"Have a Bloody Goal",
 	"2268240":"The Razorform",
