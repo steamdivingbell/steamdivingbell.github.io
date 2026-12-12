@@ -154660,6 +154660,7 @@ window.game_names = {
 	"2243710":"Rune Factory 3 Special",
 	"2243850":"Frosty's Cold Hard Produce!",
 	"2243860":"Tick, Tank, Boom Playtest",
+	"2243870":"Protectors of Balance - The Beginning",
 	"2243880":"The Specter Chronicles: Episode 1 - The False Prophet",
 	"2243890":"A Simpler World",
 	"2243900":"Unexpected Futa Corruption",
