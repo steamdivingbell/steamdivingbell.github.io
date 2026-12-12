@@ -165302,7 +165302,7 @@ window.game_names = {
 	"2386157":"Train Sim World\u00ae 4: West Cornwall Steam Railtour Add-On",
 	"2386158":"Train Sim World\u00ae 4: Amtrak's Acela\u00ae",
 	"2386159":"Train Sim World\u00ae 4: Thameslink BR Class 700/0 EMU Add-On",
-	"2386160":"Skeleton Hotel : Season 10",
+	"2386160":"Skeleton Hotel Season 10",
 	"2386170":"Train Sim World\u00ae 4: Northeast Corridor: New York - Trenton",
 	"2386171":"Train Sim World\u00ae 4: Peak Forest Railway: Ambergate - Chinley & Buxton Route Add-On",
 	"2386172":"Train Sim World\u00ae 4: Blackpool Branches: Preston - Blackpool & Ormskirk Route Add-On",
