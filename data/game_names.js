@@ -175011,6 +175011,7 @@ window.game_names = {
 	"2519360":"Escape from the Nursing Home Demo",
 	"2519370":"\u30d5\u30a3\u30c3\u30b7\u30e5\u30aa\u30a2\u30c1\u30ad\u30f3 \u30c1\u30ad\u30f3\u30b5\u30d0\u30a4\u30d0\u30fc",
 	"2519380":"Hentai Devil",
+	"2519390":"Thistlewick",
 	"2519400":"Escape From Nalaxion",
 	"2519420":"Cat city",
 	"2519440":"Tangled Crisis",
