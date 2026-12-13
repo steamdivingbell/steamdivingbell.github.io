@@ -182797,6 +182797,7 @@ window.game_names = {
 	"2631610":"Pocket Mini Golf",
 	"2631620":"Wild Terra 2 - Witchcraft Pack",
 	"2631630":"Eroblast: Waifu Dating Sim",
+	"2631640":"Rollercoaster Survivors",
 	"2631650":"Nif Nif",
 	"2631660":"Reaplaced Soundtrack",
 	"2631670":"That Gun Crafter Cat Demo",
