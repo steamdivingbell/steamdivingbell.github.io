@@ -182018,6 +182018,7 @@ window.game_names = {
 	"2621150":"\u0414\u0440\u0435\u0432\u043d\u0438\u0435 \u042f\u0449\u0435\u0440\u044b \u041f\u0440\u043e\u0442\u0438\u0432 \u0420\u0443\u0441\u043e\u0432: \u0411\u0438\u0442\u0432\u0430 \u0437\u0430 \u0413\u0438\u043f\u0435\u0440\u0431\u043e\u0440\u0435\u044e",
 	"2621160":"Battle Wizard Attack",
 	"2621170":"The Last King Playtest",
+	"2621180":"InnerQuest",
 	"2621200":"Wander Stars Demo",
 	"2621220":"Tile Ruler",
 	"2621250":"TRET Playtest",
