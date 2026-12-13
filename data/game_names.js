@@ -171392,6 +171392,7 @@ window.game_names = {
 	"2467210":"Chinese Chess-Wargame",
 	"2467220":"TapTap Princess",
 	"2467230":"\u951a\u70b9\u964d\u4e34-\u8fd1\u672a\u6765\u79d1\u5e7bRPG",
+	"2467240":"Lost Order",
 	"2467250":"Casino Of Desire",
 	"2467260":"RPG Maker 3D Character Converter - SD-VRM",
 	"2467280":"\u4eba\u5076\u5de5\u574a",

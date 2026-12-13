@@ -77,6 +77,7 @@ window.header_images = {
 	"758430":"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758430/98aa892a7a1eeca847b641abe05cc34b5bcb8273/header.jpg?t=1786346249",
 	"766270":"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/766270/7badd4afdbdb4e9aa3bdbe15c661bcb535bb0c1b/header.jpg?t=1794935173",
 	"767320":"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/767320/3b65b8a82a07a5dfdc13060516c9f2a49d99e683/header.jpg?t=1773126006",
+	"770470":"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/770470/720047ab2e17586352c66e6f6f6b501ad9a5516e/header.jpg?t=1796837451",
 	"776250":"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/776250/b336b7ef87500321974f227defa2ecf40aeb450c/header.jpg?t=1789824034",
 	"778510":"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/778510/833bf0c913c3cbea2e75b4d4228c321af670503d/header.jpg?t=1788429632",
 	"792240":"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/792240/c59f0708fd5674511c3dc935dc3c19477e5cda0c/header.jpg?t=1791717102",
