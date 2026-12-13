@@ -187588,6 +187588,7 @@ window.game_names = {
 	"2700310":"Anti-Extinction",
 	"2700330":"Dungeonborne Demo",
 	"2700340":"X4: Timelines",
+	"2700350":"Navalis",
 	"2700370":"Vector Bias",
 	"2700380":"Urban Escape",
 	"2700390":"Arkham Detective",
