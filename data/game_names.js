@@ -186025,6 +186025,7 @@ window.game_names = {
 	"2677830":"U-Sharp: The Unity Coding Learning Game",
 	"2677850":"Reign Down",
 	"2677860":"Ikonei Island: An Earthlock Adventure Soundtrack",
+	"2677880":"Emerging Giants",
 	"2677890":"HOT MOM WANTS SEX",
 	"2677910":"ClearIt 16",
 	"2677920":"Barbarous: Family Secrets",
