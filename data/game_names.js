@@ -191782,6 +191782,7 @@ window.game_names = {
 	"2762490":"\u30b3\u30df\u30c3\u30af\u30d0\u30c1\u30b3\u30fc\u30f3!!",
 	"2762520":"Journey to the End",
 	"2762530":"Stacking Fairy",
+	"2762540":"Ultimate GTA Blaster",
 	"2762560":"Abyssal Frontier",
 	"2762590":"Furry Shakespeare: To Date Or Not To Date Cat Girls? If Made Today",
 	"2762610":"Piranha Feeding",
