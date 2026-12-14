@@ -195990,6 +195990,7 @@ window.game_names = {
 	"2821290":"SUNSOFT is Back! \u30ec\u30c8\u30ed\u30b2\u30fc\u30e0\u30bb\u30ec\u30af\u30b7\u30e7\u30f3",
 	"2821300":"Neon Runners Playtest",
 	"2821320":"Legend of Marrow",
+	"2821340":"World of Tycoon",
 	"2821350":"Corrupted",
 	"2821360":"Something's Not Right",
 	"2821370":"\u6d1e\u5929 Demo",
