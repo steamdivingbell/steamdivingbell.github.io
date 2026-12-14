@@ -198326,6 +198326,7 @@ window.game_names = {
 	"2854870":"Astro Miner: Moons DLC",
 	"2854890":"Alex's Hope & Alex's Solitude Soundtrack",
 	"2854930":"Towaga: Among Shadows Soundtrack",
+	"2854940":"Anthro-Terra",
 	"2854970":"The Allure Of Wanton Cove Demo",
 	"2854980":"MADNESS",
 	"2854990":"These Thieving Hearts",
