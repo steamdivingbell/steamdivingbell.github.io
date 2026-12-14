@@ -201011,6 +201011,7 @@ window.game_names = {
 	"2893970":"The New Sheriff",
 	"2893980":"Press Axe Demo",
 	"2893990":"Ninjas on Trampolines",
+	"2894000":"Vote for Us!",
 	"2894010":"Nyanco Viewer Plus",
 	"2894020":"\u897f\u95e8\u7acb\u5fd7\u4f20 Demo",
 	"2894030":"Fantasy Jigsaw Puzzles - Lost Empires",
