@@ -205,6 +205,7 @@ window.header_images = {
 	"1188380":"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1188380/ce8f3da899d70ad8eaeddc8a713691124cd9d8db/header.jpg?t=1787295575",
 	"1188410":"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1188410/d0fc4227b5313559d62c6c17406e0375ed4fceee/header.jpg?t=1788533832",
 	"1188960":"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1188960/bc6cc12d0d0d27594237a8ed1626b610fd722af2/header.jpg?t=1794478065",
+	"1189410":"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1189410/cb99e7360ef09b4a5dfd15420150a74f352aaaa4/header.jpg?t=1796940084",
 	"1191740":"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1191740/fa1fe3d1b522f045963abf541fc03e23b7bd8db8/header.jpg?t=1796308953",
 	"1192170":"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1192170/15f922295e504982caf597966bd89f1b8cc577cd/header.jpg?t=1793029401",
 	"1194040":"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1194040/c970114b3fb3d5e1a2bacb0909fddf37c086292f/header.jpg?t=1756053323",
