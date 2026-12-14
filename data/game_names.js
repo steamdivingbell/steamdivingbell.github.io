@@ -193106,6 +193106,7 @@ window.game_names = {
 	"2781040":"Super Laura Up Soundtrack",
 	"2781050":"COGMO",
 	"2781060":"Waven - Drhell's Bells Pack",
+	"2781080":"AUTO KILLER MECHA",
 	"2781100":"Out of Action Demo",
 	"2781110":"Modulus: Playtest",
 	"2781120":"Temporal Distortion",
