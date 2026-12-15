@@ -212201,6 +212201,7 @@ window.game_names = {
 	"3052430":"Voice Love on Air - Freely Match Performance Types Pass",
 	"3052440":"The Adventures of Nerdstan - Supporter Pack",
 	"3052450":"Morimens",
+	"3052460":"\u30a8\u30ed\u30b2\u4f1a\u793e\u306e\u7981\u65ad\u306e\u30bb\u30af\u30cf\u30e9\u4e8b\u60c5\uff5e\u72d9\u308f\u308c\u305f\u65b0\u4eba\u30a4\u30e9\u30b9\u30c8\u30ec\u30fc\u30bf\u30fc\uff5e\u30c7\u30e9\u30c3\u30af\u30b9",
 	"3052480":"Dear His Majesty",
 	"3052490":"Spaced Liberation Playtest",
 	"3052500":"ColdRidge",
