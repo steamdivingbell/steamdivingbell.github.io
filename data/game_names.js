@@ -213765,7 +213765,7 @@ window.game_names = {
 	"3074540":"Roads of Ruin",
 	"3074550":"Mind of War Demo",
 	"3074560":"\u98ce\u94c3Windbell",
-	"3074570":"Keena The Voidslayer",
+	"3074570":"Keena the VoidSlayer",
 	"3074590":"HOVERDRIVE",
 	"3074610":"EasySimple2DShootingGame",
 	"3074630":"\u56de\u5230\u7ec8\u5c40\u4e4b\u59cb",
