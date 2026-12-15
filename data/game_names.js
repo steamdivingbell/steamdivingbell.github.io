@@ -211300,7 +211300,7 @@ window.game_names = {
 	"3039340":"A Whisper in the Twilight: Chapter Two",
 	"3039350":"The Mythical City 4",
 	"3039360":"Luna's Diary",
-	"3039370":"You Died!",
+	"3039370":"Abreaction",
 	"3039390":"Tank Chess - Simplified Realistic Tank Skins",
 	"3039400":"Tank Chess - Stylized Tank Skins",
 	"3039420":"Senorita El Chupacabra Demo",
