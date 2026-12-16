@@ -232394,6 +232394,7 @@ window.game_names = {
 	"3335550":"Forgotten Cave: Roguelite Dungeon Crawler Demo",
 	"3335560":"STARMETAL CRUSADERS Demo",
 	"3335570":"Goblin Assault: Tower Defense Demo",
+	"3335590":"The Pack Survives",
 	"3335600":"Escape The Room",
 	"3335610":"Infernal Chess 3D Demo",
 	"3335630":"Steel Effigy Playtest",
