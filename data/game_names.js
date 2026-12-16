@@ -230546,6 +230546,7 @@ window.game_names = {
 	"3308680":"\u5973\u6b66\u795e\u5c0f\u968a\uff1a\u7a81\u7834\u91cd\u570d \u539f\u8072\u5e36",
 	"3308690":"Aether Abyss",
 	"3308700":"\u9ed1\u8272\u94b1\u7bb1/Be rich or good",
+	"3308730":"Metropolis Origins",
 	"3308800":"\u94f6\u6cb3\u5148\u950b",
 	"3308810":"\uad50\uc218\ub2d8\uacfc \ud568\uaed8\ud558\ub294 \ub300\ud559\uad50 \uc878\uc5c5\ud558\uae30",
 	"3308820":"Life with VRoid Demo",
