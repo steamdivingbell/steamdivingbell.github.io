@@ -20,6 +20,8 @@ jobs:
 
     steps:
     - uses: actions/checkout@main
+      with:
+        ref: main
     - uses: actions/checkout@main
       with:
         repository: steamdivingbell/divingbell-data
