@@ -260998,7 +260998,7 @@ window.game_names = {
 	"3734880":"Time Assassin",
 	"3734890":"2 Fights in 2 Tight Spaces",
 	"3734930":"Demonborg Mining Co",
-	"3734940":"Hextalia",
+	"3734940":"Hextalia: Tower Defense",
 	"3734950":"SCALE BULLET \uff5eAfter Story\uff5e Demo",
 	"3734960":"Tele E Mezzo Demo",
 	"3734970":"Neon Colony Playtest",
