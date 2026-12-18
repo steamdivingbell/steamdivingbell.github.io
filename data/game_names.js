@@ -267458,7 +267458,7 @@ window.game_names = {
 	"3824540":"TIME COWBOY Demo",
 	"3824550":"Mirror Match",
 	"3824580":"NEKRO3 Demo",
-	"3824590":"Decision Point: Battlegroup Operational Simulator",
+	"3824590":"Decision Point",
 	"3824600":"AlphaFurry 2",
 	"3824610":"Wicked Cabins",
 	"3824620":"Laser Planet: The Laser Wars Closed Test",
