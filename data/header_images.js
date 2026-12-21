@@ -1,5 +1,5 @@
 window.header_images = {
-	"247970":"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247970/c0d86dfb1e69d6165de8556949746d46e1d28f96/header.jpg?t=1795017110",
+	"247970":"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247970/c0d86dfb1e69d6165de8556949746d46e1d28f96/header.jpg?t=1797007022",
 	"275270":"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275270/2955a8e36a76ef04cd616dfb57bf685209982966/header.jpg?t=1756852763",
 	"283720":"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/283720/f2dbfad9922bd438c611f7b6943b5f8dbda71dc6/header.jpg?t=1756853489",
 	"286180":"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286180/e27667eb7bf23f775c960d17bb79639dab825015/header.jpg?t=1795215358",
