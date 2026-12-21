@@ -34,11 +34,12 @@ This project is a web app that helps you find new games on steam. The basic idea
 
 
 
+
 # Statistics
 ```
-Total games in the database:  276767
-Games with >10,000 reviews:   2166 (0.782607753091951 %)
-Games with >75% review score: 40773 (14.731886388189343 %)
+Total games in the database:  286546
+Games with >10,000 reviews:   2184 (0.7621812902640414 %)
+Games with >75% review score: 41689 (14.54879844771869 %)
 
-Last updated: 2026-12-04 19:14:14.424041
+Last updated: 2026-12-21 05:26:15.437880
 ```
