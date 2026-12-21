@@ -23608,6 +23608,7 @@ window.game_names = {
 	"446132":"Far Cry Primal - JP Uplay Activation",
 	"446135":"Far Cry Primal APEX edition - JP Uplay Activation",
 	"446142":"Far Cry Primal Pre-order - JP Uplay Activation",
+	"446170":"Earthrise | First Impact",
 	"446240":"Trawl",
 	"446250":"Silver Bullet: Prometheus",
 	"446270":"UnnyWorld",
