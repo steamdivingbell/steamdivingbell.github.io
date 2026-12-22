@@ -44292,7 +44292,7 @@ window.game_names = {
 	"729580":"Malzbie's Pinball Collection",
 	"729590":"South Park The Fractured But Whole - Super Streamer Starter Pack",
 	"729600":"Malzbie's Pinball Collection - Carnival Table",
-	"729610":"\u8056\u5263\u30ec\u30a4\u30f4\u30e9\u30f3\u30b7\u30eb\u7269\u8a9e\uff06\u8056\u5263\u30ec\u30a4\u30f4\u30e9\u30f3\u30b7\u30eb\u7269\u8a9e+(Plus) episode1,2,3",
+	"729610":"HolySwordRaveranciel\uff06HolySwordRaveranciel+(Plus)Episode1,2,3,4,5",
 	"729620":"Malzbie's Pinball Collection - The Garden Table",
 	"729630":"Command LIVE - Black Gold Blitz",
 	"729640":"BOMBFEST",
