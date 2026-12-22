@@ -54491,7 +54491,7 @@ window.game_names = {
 	"879550":"Ruby & Majesty: Treasure Team Demo",
 	"879580":"Hyperball",
 	"879600":"Ones and Zeroes",
-	"879610":"Girl Mod | GIRLS VR (create + pose in VR)",
+	"879610":"Girl Mod | Character Creator",
 	"879620":"Armored Train",
 	"879660":"10k",
 	"879670":"Battle Simulator",
