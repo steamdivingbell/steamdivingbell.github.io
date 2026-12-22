@@ -54610,6 +54610,7 @@ window.game_names = {
 	"881600":"Fasaria World: Ancients of Moons Server",
 	"881610":"Professor Watts Word Search: Space Voyage",
 	"881620":"Plumber: the Pipe Rush",
+	"881630":"Return of Warrior",
 	"881660":"Pinball Wicked - Supporter Upgrade",
 	"881670":"Screensavers VR",
 	"881680":"Mouse Enhancer Pro",
