@@ -43429,7 +43429,7 @@ window.game_names = {
 	"716510":"Little Kite - Original Soundtrack",
 	"716550":"Arma 3 Community Guide Series: Jets",
 	"716560":"Trancelation",
-	"716570":"Spellburst!",
+	"716570":"Spellflurry",
 	"716580":"The Escapists 2 - Wicked Ward",
 	"716600":"Premier Buggy Racing Tour",
 	"716620":"THE KING OF FIGHTERS: DESTINY: RECEPTION",
