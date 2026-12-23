@@ -67575,6 +67575,7 @@ window.game_names = {
 	"1066140":"Now You See - A Hand Painted Horror Adventure",
 	"1066150":"OMSI 2 Add-On D\u00fcsseldorf",
 	"1066160":"Captain Fly and Sexy Girls at the Night Club",
+	"1066170":"Diceshark",
 	"1066180":"Crisis Brigade 2 reloaded",
 	"1066190":"Conan Exiles - Year 2 Season Pass",
 	"1066210":"Soviet Souls",
