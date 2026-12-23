@@ -72109,7 +72109,7 @@ window.game_names = {
 	"1124630":"Lonepath",
 	"1124640":"Sacred Siren",
 	"1124660":"STORM AREA 51: AYY LMAO EDITION",
-	"1124680":"SLIME LOL",
+	"1124680":"Slime Forever",
 	"1124690":"La Introducci\u00f3n",
 	"1124700":"Wintercearig - Support the Devs ($1)",
 	"1124701":"Wintercearig - Support the Devs ($5)",
