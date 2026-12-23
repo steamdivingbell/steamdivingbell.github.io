@@ -70465,7 +70465,7 @@ window.game_names = {
 	"1104610":"\u6771\u65b9\u899a\u9192\u73e0\uff08\u203b\u4e8c\u6b21\u5275\u4f5c\uff09 \uff5e Fan-made Virtual Autography.",
 	"1104620":"The Lost VR",
 	"1104630":"PixoCities",
-	"1104660":"MO:Astray",
+	"1104660":"MO: Astray",
 	"1104670":"BAFF 2",
 	"1104690":"Hard to be a King",
 	"1104710":"A Lazy Magic Teacher",
