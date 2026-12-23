@@ -68428,6 +68428,7 @@ window.game_names = {
 	"1077760":"AGENT 00111",
 	"1077850":"Grave of the Petrified",
 	"1077860":"Wardialler",
+	"1077870":"Miguel, Detektiv auf leisen Pfoten",
 	"1077880":"Hex Kingdoms",
 	"1077890":"Catch a Duck",
 	"1077970":"Dry Drowning",
