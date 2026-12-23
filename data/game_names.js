@@ -73215,6 +73215,7 @@ window.game_names = {
 	"1141410":"Emo Simulator",
 	"1141420":"Rem Survival Dedicated Server",
 	"1141450":"Dodge Rocket",
+	"1141480":"Head Coach Football",
 	"1141500":"Fantasy Grounds - Protomen of the Black Bog Post-Apocalyptic Savage Tale (SWADE)",
 	"1141510":"One Fantasy Shooter",
 	"1141520":"My Only Sunshine Demo",
