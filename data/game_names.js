@@ -71670,7 +71670,7 @@ window.game_names = {
 	"1120330":"Sky of Tides",
 	"1120340":"Meu Mundo",
 	"1120360":"At Home Alone II",
-	"1120370":"\u5834\u5916\u4eba\u751f",
+	"1120370":"Mini Life \u5834\u5916\u4eba\u751f",
 	"1120390":"Tri6: Infinite",
 	"1120400":"Terra Randoma",
 	"1120410":"Apollo 11 VR",
