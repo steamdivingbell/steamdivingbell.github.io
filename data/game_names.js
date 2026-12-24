@@ -77191,6 +77191,7 @@ window.game_names = {
 	"1194857":"AUDICA - Nicki Minaj - \"Starships\"",
 	"1194858":"AUDICA - Sia ft. Kendrick Lamar - \"The Greatest\"",
 	"1194859":"AUDICA - Zedd, Maren Morris & Grey - \"The Middle\"",
+	"1194860":"Mary The Red Hour",
 	"1194870":"Winter Worm, Summer Grass",
 	"1194890":"Star of Lemutia : Reborn",
 	"1194910":"Celestial",
