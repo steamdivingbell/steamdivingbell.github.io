@@ -93991,6 +93991,7 @@ window.game_names = {
 	"1422350":"Fantasy Grounds - The Lightless Beacon",
 	"1422360":"The Woodworker",
 	"1422380":"Witches x Warlocks",
+	"1422390":"Rikube",
 	"1422410":"Into the Pit",
 	"1422420":"Dodgeball Academia",
 	"1422430":"Next Space Rebels",
