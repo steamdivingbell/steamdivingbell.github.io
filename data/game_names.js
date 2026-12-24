@@ -75556,7 +75556,7 @@ window.game_names = {
 	"1173410":"My Breast Friend Sally",
 	"1173420":"Wizardians: In Defence of Magic",
 	"1173500":"Kira's Contract",
-	"1173510":"XSOverlay",
+	"1173510":"XSOverlay - VR / OVR Desktop Overlay",
 	"1173520":"Trajes Fatais: Suits of Fate Demo",
 	"1173550":"Winning Post 9 2020",
 	"1173560":"The Flower on Christmas Eve Original Sound Track",
