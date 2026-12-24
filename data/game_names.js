@@ -85688,6 +85688,7 @@ window.game_names = {
 	"1308310":"Starship Inspector Demo",
 	"1308350":"Deer Hunter xTreme Focal Plane",
 	"1308360":"GUN JAM",
+	"1308390":"Ch\u00e3o Vermelho",
 	"1308410":"Rolling Cube",
 	"1308420":"\u751c\u871c\u5c9b",
 	"1308430":"Dark Water Demo",
