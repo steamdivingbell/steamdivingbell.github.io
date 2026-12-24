@@ -80301,6 +80301,7 @@ window.game_names = {
 	"1235460":"Angry Bunny 2: Lost hole",
 	"1235470":"Lotus Knight",
 	"1235480":"Abst Clicker Farm",
+	"1235490":"Project Open Wingsuit",
 	"1235510":"\u6674\u7a7a\uff1a\u672a\u6765\u7684\u5b88\u671b",
 	"1235520":"HENTAI DANCE",
 	"1235530":"Yag - Cartoon Content",
