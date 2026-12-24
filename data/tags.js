@@ -397,6 +397,7 @@ window.tags = {
 	"33572":{"categories":["subgenre"],"name":"Mahjong"},
 	"35079":{"categories":["genre","subgenre","sim"],"name":"Job Simulator"},
 	"37376":{"categories":["subgenre"],"name":"Falling Blocks"},
+	"37799":{"categories":["genre","subgenre","sim"],"name":"Combat Flight Simulator"},
 	"42089":{"categories":["feature","scary"],"name":"Jump Scare"},
 	"42152":{"categories":["story","feature"],"name":"Dialogue Heavy"},
 	"42329":{"categories":["simgredient","theme","actions_and_activities"],"name":"Coding"},
