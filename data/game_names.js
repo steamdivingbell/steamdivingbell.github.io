@@ -87652,7 +87652,7 @@ window.game_names = {
 	"1334510":"Jane Skriff",
 	"1334530":"I AM FLY",
 	"1334560":"GoatShelter",
-	"1334570":"Hardship",
+	"1334570":"Hardship: Planetary Colony Simulation",
 	"1334580":"October Night Games",
 	"1334590":"Furry Love",
 	"1334610":"Takelshin",
