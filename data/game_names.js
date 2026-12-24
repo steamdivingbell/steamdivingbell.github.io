@@ -79008,6 +79008,7 @@ window.game_names = {
 	"1217400":"Sierra Ops : Episode 2 - Dissonance and Resonance",
 	"1217401":"Sierra Ops: Season Pass",
 	"1217410":"\u5b5f\u5fb7\u5927\u5c0f\u59d0\u4e0e\u81ea\u7206\u5c11\u5e74THREE KINGDOM FANTASY",
+	"1217420":"Blix",
 	"1217440":"Cold Winter Morning",
 	"1217460":"Black Smith Demo",
 	"1217480":"Frontier - TRS",
