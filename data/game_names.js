@@ -90081,7 +90081,7 @@ window.game_names = {
 	"1368640":"Black Knight - Milena",
 	"1368670":"Beach Volleyball Competition",
 	"1368680":"SAWMOUTh Demo",
-	"1368690":"\u9634\u9633\u7f57\u76d8\uff1a\u79e6\u9675",
+	"1368690":"\u86ca\u5a46\uff1a\u4e1c\u6d77\u5730\u5bab",
 	"1368700":"Cage(\u56da\u5c9b)",
 	"1368740":"Necrobarista - OST",
 	"1368750":"Jigsaw Puzzles: Master Artists of Old",
