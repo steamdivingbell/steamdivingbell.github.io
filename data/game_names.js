@@ -76220,6 +76220,7 @@ window.game_names = {
 	"1181330":"D3D INSIDE",
 	"1181350":"Fantasy Grounds - Forest Tavern (Map Pack)",
 	"1181360":"Elette Fragments",
+	"1181370":"Chronofarm",
 	"1181390":"ID-EGO",
 	"1181400":"Path of Giants",
 	"1181430":"Kiss Upload",
