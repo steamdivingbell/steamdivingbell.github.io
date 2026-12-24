@@ -91286,6 +91286,7 @@ window.game_names = {
 	"1385570":"Fateholder Quest",
 	"1385580":"Bullets Are Fatal!",
 	"1385590":"Spark The Battle Dog",
+	"1385600":"\u975e\u5b89\u5168\u533a",
 	"1385620":"Model Sisters / \u6a21\u7279\u59d0\u59b9",
 	"1385650":"Hot Pot For One (Endless Mode Now Available)",
 	"1385660":"Video Game Library Simulator",
