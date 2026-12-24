@@ -83857,7 +83857,7 @@ window.game_names = {
 	"1283920":"Advanced creator of labyrinths",
 	"1283930":"Half-Life: Restored",
 	"1283960":"\u4e1c\u65b9\u5e7b\u7075\u5f55 ~ Touhou Hakanai Cards",
-	"1283970":"YoloMouse - Cursor Changer",
+	"1283970":"YoloMouse - Universal Cursor Changer",
 	"1283980":"Retro Ride",
 	"1284010":"\u5984\u60f3\u7834\u7efd\uff1a\u91cd\u6784\u7bc7",
 	"1284050":"Dissection",
