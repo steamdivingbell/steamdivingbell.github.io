@@ -97840,6 +97840,7 @@ window.game_names = {
 	"1474210":"Aerial Raver Demo",
 	"1474220":"Wonder Defense: Chapter Earth",
 	"1474230":"Iron Ascension Demo",
+	"1474240":"Street Fighter V - Season 5 Special Wallpapers",
 	"1474280":"Last Kingdom - The Card Game",
 	"1474300":"MonCon",
 	"1474320":"In Sound Mind Playtest",
