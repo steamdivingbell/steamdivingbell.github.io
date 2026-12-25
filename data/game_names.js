@@ -109294,6 +109294,7 @@ window.game_names = {
 	"1636990":"Zahalia: The Curse of Zezor",
 	"1637000":"Irongrave Tactics",
 	"1637030":"TANKBOX",
+	"1637040":"\u8d64\u3044\u4e16\u754c",
 	"1637070":"My New Memories",
 	"1637100":"Orbital Defence Command",
 	"1637110":"MoneyFalls - Coin Pusher Simulator",
