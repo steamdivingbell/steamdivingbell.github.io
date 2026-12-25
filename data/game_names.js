@@ -105585,6 +105585,7 @@ window.game_names = {
 	"1583320":"Pro Soccer Online",
 	"1583330":"GRAAG",
 	"1583340":"The Tower Of TigerQiuQiu 2 - Tiger Tank 70 \u2163",
+	"1583350":"SlimeRise",
 	"1583360":"Celestial Tear: Lost World",
 	"1583370":"In Marte - The First Moon",
 	"1583390":"Meat Beating: No More Horny",
