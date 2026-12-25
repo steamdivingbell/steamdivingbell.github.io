@@ -99637,6 +99637,7 @@ window.game_names = {
 	"1499560":"LastCloudia",
 	"1499590":"Winter Resort Simulator 2 - TechnoAlpin - Snow Expert Pack",
 	"1499600":"Space Slurpies Demo",
+	"1499620":"Waste Empire",
 	"1499640":"Y.E.T.I",
 	"1499650":"The Last Islands of Man Demo",
 	"1499660":"Cute animal jigsaw puzzle",
