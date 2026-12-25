@@ -102603,6 +102603,7 @@ window.game_names = {
 	"1542110":"Daydream: Forgotten Sorrow",
 	"1542120":"Tanky Tanks",
 	"1542140":"Mage Noir - Infinity",
+	"1542150":"Heartwood",
 	"1542160":"Vacation Adventures: Park Ranger 5",
 	"1542170":"vissekom",
 	"1542190":"Potata: Fairy Flower - Digital Artbook",
