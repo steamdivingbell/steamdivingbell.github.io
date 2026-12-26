@@ -125613,7 +125613,7 @@ window.game_names = {
 	"1832040":"Flintlock: The Siege of Dawn",
 	"1832050":"All Quiet Roads",
 	"1832070":"Desperate Vlad",
-	"1832090":"Turtles",
+	"1832090":"Turtle'Z",
 	"1832100":"Red Solstice 2: Survivors - CONDATIS GROUP",
 	"1832110":"Urchins and Ink",
 	"1832130":"VINE",
