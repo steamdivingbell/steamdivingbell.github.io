@@ -129614,6 +129614,7 @@ window.game_names = {
 	"1886520":"Bako Demo",
 	"1886530":"Mister Versatile: Versivion",
 	"1886560":"Fantasy Grounds - Starfinder Flip-Tiles - Space Station Starter Set",
+	"1886570":"Stage Hazard",
 	"1886580":"Fantasy Grounds - Starfinder RPG - Flip-Tiles - City Starter Set",
 	"1886590":"Fantasy Grounds - D&D Classics: B1 In Search of the Unknown (Basic)",
 	"1886600":"Trapped in the Forest",
