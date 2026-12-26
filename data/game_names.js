@@ -117397,6 +117397,7 @@ window.game_names = {
 	"1726470":"Visceratum Demo",
 	"1726480":"Go Home, Mr. Fisk - Supporter DLC",
 	"1726490":"Warhammer 40,000: Battlesector Soundtrack",
+	"1726510":"Hoodmen",
 	"1726520":"Cyber Hook - Lost Numbers DLC",
 	"1726530":"Toaster Arena",
 	"1726550":"The Circle Of Suffering",
