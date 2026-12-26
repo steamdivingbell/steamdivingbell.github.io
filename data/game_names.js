@@ -119475,7 +119475,7 @@ window.game_names = {
 	"1752460":"OMSI 2 Add-On Coachbus 250Next",
 	"1752480":"Beasties Demo",
 	"1752500":"Badlands Racer",
-	"1752510":"Spellscape Survivor",
+	"1752510":"Spellscape",
 	"1752520":"Castle of Shikigami 2 - Demo",
 	"1752530":"B-17 Flying Fortress The Bloody 100th",
 	"1752540":"Lost Twins 2",
