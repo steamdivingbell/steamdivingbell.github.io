@@ -122653,7 +122653,7 @@ window.game_names = {
 	"1795080":"Fantasy Sliding Puzzle 4",
 	"1795090":"Monastery Builder",
 	"1795100":"IRON EVIL",
-	"1795110":"150+ Classic Card Games Pack",
+	"1795110":"150+ Classic Card Games - Solitaire Collection",
 	"1795150":"Opportunity",
 	"1795170":"\u8d85\u5c06\u68cb",
 	"1795180":"Ice Station Z",
