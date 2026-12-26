@@ -117643,6 +117643,7 @@ window.game_names = {
 	"1730090":"Evil Soul \u90aa\u6076\u4e4b\u9b42",
 	"1730100":"69 Yuki Love",
 	"1730110":"Dinogotchi",
+	"1730120":"Carpet Commandos",
 	"1730130":"\uc800\uc8fc\ubc1b\uc740\ud559\uad50 (Cursed School)",
 	"1730140":"LIGHT\uff1aBlack Cat & Amnesia Girl",
 	"1730150":"Captain Jackson",
