@@ -130631,6 +130631,7 @@ window.game_names = {
 	"1900230":"Vetrex",
 	"1900250":"Demonschool",
 	"1900260":"\u865a\u62df\u4e3b\u64ad\u6a21\u62df\u5668 \u6d4b\u8bd5\u7248",
+	"1900270":"F.E.N.T Zombies",
 	"1900280":"Just Ignore Them: Brea's Story Tape 1",
 	"1900290":"GO, GO, Knight!",
 	"1900300":"The Bad Son",
