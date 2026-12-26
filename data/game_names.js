@@ -122086,6 +122086,7 @@ window.game_names = {
 	"1787170":"Squidoku",
 	"1787180":"Revenge on the Streets 3",
 	"1787190":"Hamster Blitz!",
+	"1787200":"Like Riding a Bike",
 	"1787210":"YOKAIWARE",
 	"1787230":"Ahoy",
 	"1787250":"Hentai Sakura \ud83c\udf38\ud83c\udf0a - Artbook",
