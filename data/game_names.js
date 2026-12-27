@@ -144821,6 +144821,7 @@ window.game_names = {
 	"2111470":"Wandering Duelist",
 	"2111480":"Burst!",
 	"2111490":"Sins From Magdala",
+	"2111500":"Colony Building Simulator",
 	"2111520":"Sex Adventures - Swingers Gym",
 	"2111540":"Lovelust: Project Stockholm",
 	"2111550":"Schrodinger's Cat Burglar",
