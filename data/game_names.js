@@ -153894,6 +153894,7 @@ window.game_names = {
 	"2232100":"Towards the Unknown",
 	"2232110":"ForRest Paper Doll",
 	"2232120":"Answenarium",
+	"2232150":"Visualis Waves",
 	"2232180":"Backrooms Descent: Multiplayer Horror",
 	"2232200":"First Snow",
 	"2232230":"War Thunder - MiG-23ML Pack",
