@@ -155058,7 +155058,7 @@ window.game_names = {
 	"2248200":"The end is nahual: If I may say so Demo",
 	"2248220":"BOSSES",
 	"2248230":"YesterSol",
-	"2248250":"\u542c\u8bf4\u8fd9\u91cc\u6709\u602a\u517d",
+	"2248250":"They Say: Idle Monsters",
 	"2248260":"Full Gear Demo",
 	"2248270":"Cardboard Fish",
 	"2248280":"The Kaiyo Mission",
