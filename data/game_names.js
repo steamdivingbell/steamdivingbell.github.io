@@ -161847,6 +161847,7 @@ window.game_names = {
 	"2339200":"Glowing Stones : Heroes' Awakening Demo",
 	"2339210":"HAZAMA_QUEEN Soundtrack",
 	"2339220":"\u8ff7\u4f60\u9053\u6559",
+	"2339240":"GameVerse",
 	"2339250":"Genesis of a Small God Demo",
 	"2339260":"Voltorometer Recharged +",
 	"2339280":"Need for Speed\u2122 Unbound - Vol.3 Customs Pack",
