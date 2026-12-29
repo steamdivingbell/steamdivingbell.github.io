@@ -160871,6 +160871,7 @@ window.game_names = {
 	"2325860":"Road 66",
 	"2325870":"\u5b8c\u86cb\uff01\u6211\u88ab\u7f8e\u5973\u5305\u56f4\u4e86\uff01 \u8bd5\u7528\u7248",
 	"2325880":"Battle Of Zodiacs - Card Game",
+	"2325890":"Sufferance",
 	"2325910":"SUPER DRINK BROS -Fighter Collection First-",
 	"2325911":"SUPER DRINK BROS -Fighter Collection Second-",
 	"2325920":"Forestrike",
