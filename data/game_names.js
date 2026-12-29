@@ -158497,6 +158497,7 @@ window.game_names = {
 	"2295120":"Creature Creation Station",
 	"2295130":"\u4eba\u7c7b\u4fdd\u5b58\u8ba1\u5212 Human Save Plan Demo",
 	"2295150":"Dragonfall",
+	"2295160":"VStreamer Live",
 	"2295170":"Emberville",
 	"2295180":"Tall Tales Demo",
 	"2295200":"Furry Armpits",
