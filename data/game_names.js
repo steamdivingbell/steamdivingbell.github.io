@@ -180077,6 +180077,7 @@ window.game_names = {
 	"2592070":"Roguevive: Prelude",
 	"2592090":"Gunner, HEAT, PC! Soundtrack",
 	"2592110":"Veggie Quest: The Puzzle Game Demo",
+	"2592140":"Planet Slime",
 	"2592150":"Gin - The Silver Wind Demo",
 	"2592160":"Dispatch",
 	"2592170":"Bot Maker For Discord",
