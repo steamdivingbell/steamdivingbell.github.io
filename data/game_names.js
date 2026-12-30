@@ -177313,6 +177313,7 @@ window.game_names = {
 	"2551980":"Fable Forts! - Tower Defense",
 	"2552000":"ROAD TO EXOTICS",
 	"2552010":"RunOrDie Demo",
+	"2552020":"Shadow of Arenthal",
 	"2552080":"ReThink | Evolved 5 Demo",
 	"2552100":"License to Breed",
 	"2552110":"LurkDarts",
