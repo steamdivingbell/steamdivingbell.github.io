@@ -183512,6 +183512,7 @@ window.game_names = {
 	"2640460":"Otherworld Legends - Sinistar Ruthven",
 	"2640470":"Otherworld Legends - Atomic Girl",
 	"2640490":"Super Power Racing Demo",
+	"2640500":"\u6c5f\u53571024 \u00b7 Jiangnan 1024",
 	"2640520":"Cat Warrior",
 	"2640550":"Rosas are Red (Original Soundtrack)",
 	"2640560":"\u3046\u3069\u3093\u3052\u7570\u7a2e\u59e6\u6d1e\u7a9f",
