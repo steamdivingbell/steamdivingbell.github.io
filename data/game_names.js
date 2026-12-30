@@ -169640,6 +169640,7 @@ window.game_names = {
 	"2442140":"CellQuest",
 	"2442150":"Heavy Metal Titans",
 	"2442170":"Top Jump: Hardest Parkour Game",
+	"2442200":"\u6b7b\u4ea1\u6c38\u751f Eternal life of death",
 	"2442210":"Moonflower - The Art and Lore Book",
 	"2442230":"Brave Nine",
 	"2442240":"\u5e78\u5b58\u8005\u610f\u5fd7 Demo",
