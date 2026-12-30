@@ -168895,6 +168895,7 @@ window.game_names = {
 	"2432380":"Claws & Chaos Playtest",
 	"2432400":"Overpass 2 - Polaris vehicles pack",
 	"2432401":"Overpass 2 - Career Starter Pack",
+	"2432420":"25Finz Adventure",
 	"2432430":"Symphony of War: The Nephilim Saga - Legends",
 	"2432440":"Sunrise's Order Playtest",
 	"2432450":"INVICTA: The Next Queen",
