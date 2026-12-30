@@ -184953,6 +184953,7 @@ window.game_names = {
 	"2660860":"Architectural Madman",
 	"2660870":"Gemstone Puzzle Fury",
 	"2660880":"\u6885\u65af\u52d2\u7684\u9a0e\u58eb",
+	"2660890":"Hero Autobattler",
 	"2660910":"Dark Envoy Soundtrack",
 	"2660930":"Aliya's Ascent",
 	"2660940":"Dark Envoy Artbook",
