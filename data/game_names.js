@@ -181555,7 +181555,7 @@ window.game_names = {
 	"2613420":"Mayhem Mail",
 	"2613430":"Telegraphist 1920: Beats of War Demo",
 	"2613470":"Furry Necromancer - 18+ Adult Only Patch",
-	"2613480":"LAN Party",
+	"2613480":"HANGOUT",
 	"2613490":"DreamWorks Trolls Remix Rescue Deluxe Character Pack",
 	"2613500":"Sliding Rails Demo",
 	"2613510":"Tether",
