@@ -167987,7 +167987,7 @@ window.game_names = {
 	"2419920":"Apartament 1406: Horror Soundtrack",
 	"2419930":"KoboldKroniken",
 	"2419940":"Evergreen South",
-	"2419950":"World War 2027 : Taiwan",
+	"2419950":"Project\uff1aLAST EDEN",
 	"2419970":"Pigeon Flight Simulator",
 	"2419980":"Amazing Maze Soundtrack",
 	"2419990":"Albatroz Demo",
