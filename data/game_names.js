@@ -195941,6 +195941,7 @@ window.game_names = {
 	"2818950":"Code Name: Unstable",
 	"2818960":"Mech Tech Demo",
 	"2818980":"The Gravedigger",
+	"2818990":"The Dispensary",
 	"2819000":"RPG Maker MZ - SRPG Maker Asset Pack",
 	"2819020":"Suzan's Potion Workshop Demo",
 	"2819030":"\u8be1\u62d3",
