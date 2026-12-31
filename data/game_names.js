@@ -190120,7 +190120,7 @@ window.game_names = {
 	"2736970":"Arco Demo",
 	"2736980":"Animated Jigsaw Puzzles Soundtrack",
 	"2736990":"We See You Demo",
-	"2737000":"PAPERWORKS",
+	"2737000":"Kandy",
 	"2737030":"Broken Lands Village",
 	"2737050":"Aeon\u2019s End Original Game Soundtrack: Volume Two",
 	"2737070":"Crime Simulator",
