@@ -191158,6 +191158,7 @@ window.game_names = {
 	"2751990":"Disaster Golf Demo",
 	"2752010":"Mazinator",
 	"2752020":"Lair of the Leviathan",
+	"2752030":"Sanctuary of Beasts",
 	"2752040":"PlayStatus - Media & Controller Battery Overlay",
 	"2752050":"Slayin DX Soundtrack",
 	"2752060":"Into The Flames - Support Vehicle Pack",
