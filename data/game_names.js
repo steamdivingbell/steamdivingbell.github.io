@@ -189197,6 +189197,7 @@ window.game_names = {
 	"2722500":"Streak of Power",
 	"2722510":"Welcome to the Karoshi Club Manga",
 	"2722530":"Void Wizard Demo",
+	"2722540":"\u521d\u591c",
 	"2722550":"God Of This World",
 	"2722560":"\u548c\u5979\u4e00\u8d77\u6574\u987f\u804c\u573a\uff01",
 	"2722570":"Christmas Girls",
