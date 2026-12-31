@@ -196878,6 +196878,7 @@ window.game_names = {
 	"2832470":"A Rite from the Stars: Remaster Edition",
 	"2832480":"The Chronos Event Demo",
 	"2832490":"Wizard Combat",
+	"2832500":"Ardent Inferno 2D",
 	"2832510":"Esteem - The little wolf saga",
 	"2832520":"Mind Over Magnet Playtest",
 	"2832530":"Farmer Charm",
