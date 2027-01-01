@@ -220719,7 +220719,7 @@ window.game_names = {
 	"3171890":"The Unsolved",
 	"3171900":"STAND-ALONE : Ep.0",
 	"3171910":"PAKO Caravan",
-	"3171930":"SHOJING \u30b7\u30e7\u30a6\u30b8\u30f3\u30b0",
+	"3171930":"SHOJING",
 	"3171940":"The House of Tesla Demo",
 	"3171950":"Dungeon of Erotic Master Plus Demo \u30c0\u30f3\u30b8\u30e7\u30f3\u30aa\u30d6\u30a8\u30ed\u30c1\u30c3\u30af\u30de\u30b9\u30bf\u30fc",
 	"3171970":"PAYDAY 3: Chapter 4 - Fear & Greed",
