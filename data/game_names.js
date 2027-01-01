@@ -208121,6 +208121,7 @@ window.game_names = {
 	"2993510":"mageVScastle",
 	"2993520":"Frontier Hunter - DLC : Fashion Package Final Season",
 	"2993550":"Stellar Poetry",
+	"2993560":"Catpanion",
 	"2993570":"Supermarket Simulator VR",
 	"2993590":"0101 - Sponsor",
 	"2993600":"Angel Legion-DLC Secret Gift (Green)",
