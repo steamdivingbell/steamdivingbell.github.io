@@ -205442,7 +205442,7 @@ window.game_names = {
 	"2956230":"Sclash - Sakura",
 	"2956240":"Lonely Knight - Lonely Pass",
 	"2956270":"Lonely Knight - Daily Rebirth Pass",
-	"2956280":"\u82b1\u604b\u6708\u4f9d",
+	"2956280":"Flower and Moon",
 	"2956290":"Thalassa: Edge of the Abyss Demo",
 	"2956300":"Coin-Op Vice Demo",
 	"2956310":"Cosplay Cumdump: Doing it Doujin Style",
