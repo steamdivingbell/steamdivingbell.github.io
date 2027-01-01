@@ -221640,6 +221640,7 @@ window.game_names = {
 	"3184870":"High Score Demo",
 	"3184880":"DOCE",
 	"3184900":"Deckception Demo",
+	"3184910":"Joker Roulette",
 	"3184940":"Camelot Crush: A Round Table Dating Sim",
 	"3184960":"The Defiant",
 	"3184970":"\u54c8\u8fea\u65af-\u8ba1\u5212",
