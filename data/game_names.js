@@ -219489,7 +219489,7 @@ window.game_names = {
 	"3154170":"Sonsgorod: The Archipelago Playtest",
 	"3154180":"I Want to Believe Demo",
 	"3154190":"CREAMARE - The Game",
-	"3154210":"Mighty Metas",
+	"3154210":"The King's Road",
 	"3154220":"Echoes of Dread Demo",
 	"3154240":"Tomoyo",
 	"3154260":"Food Fight Fiesta Demo",
