@@ -222893,6 +222893,7 @@ window.game_names = {
 	"3201450":"SACRATA",
 	"3201470":"Homura Hime Demo",
 	"3201480":"VoiceHealer",
+	"3201490":"BUB",
 	"3201530":"\u5df4\u54c8\u59c6\u72791-REMAKE(BAHAMUT1-REMAKE)",
 	"3201550":"Polar Pathways Demo",
 	"3201560":"RENAI BAKUDAN",
