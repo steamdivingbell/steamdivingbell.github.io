@@ -236772,6 +236772,7 @@ window.game_names = {
 	"3393520":"Criteria",
 	"3393530":"Decline",
 	"3393550":"Devoid Demo",
+	"3393560":"Kaioku",
 	"3393570":"Redline Demo",
 	"3393580":"Phantoms",
 	"3393590":"Dungeons & Drivers Playtest",
