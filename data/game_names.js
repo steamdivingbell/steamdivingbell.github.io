@@ -231894,6 +231894,7 @@ window.game_names = {
 	"3325980":"Desktop Pals Demo",
 	"3325990":"Lost & Found Collection: Free Pack",
 	"3326000":"Exot",
+	"3326010":"Thock.",
 	"3326020":"Snake in the Dark Demo",
 	"3326030":"Royal Revolt Survivors Soundtrack",
 	"3326040":"Nazireu 1.0",
