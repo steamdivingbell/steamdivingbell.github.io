@@ -232874,6 +232874,7 @@ window.game_names = {
 	"3339730":"Lust Survivor",
 	"3339770":"My Dream Sport Dating Simulator Demo",
 	"3339780":"Desktop Survivors 98",
+	"3339790":"Battle of Rock",
 	"3339800":"Alpha Cube",
 	"3339810":"Ballest of Them All",
 	"3339820":"The Null Frequency",
