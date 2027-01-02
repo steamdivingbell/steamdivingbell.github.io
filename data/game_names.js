@@ -239742,6 +239742,7 @@ window.game_names = {
 	"3435630":"5th Dimension",
 	"3435640":"Monster Mending",
 	"3435650":"Diamond Thief",
+	"3435660":"Infinity Bleed",
 	"3435680":"THEMIS Demo",
 	"3435690":"\u6843\u8272\u53cc\u4fee\u7269\u8bed",
 	"3435700":"Evolized",
