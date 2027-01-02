@@ -240923,6 +240923,7 @@ window.game_names = {
 	"3451040":"Champions City",
 	"3451050":"Machick 2 Demo",
 	"3451060":"Health Insurance Claim Denier",
+	"3451070":"Video Game Shop Simulator",
 	"3451090":"\u52a8\u53cb\u9910\u5385 Demo",
 	"3451100":"Vampire Survivors: Emerald Diorama",
 	"3451110":"Pulp Action Shotgun",
